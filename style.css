@@ -66,9 +66,11 @@ nav .gap{flex:1}
 .warn{color:var(--gold)}
 .two.top{align-items:start}
 .huge{font-size:clamp(44px,9vw,110px);line-height:1.05;overflow-wrap:anywhere}
-.shake{animation:shake .5s steps(4) infinite}
-@keyframes shake{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-10px,-6px) rotate(-6deg)}75%{transform:translate(10px,-6px) rotate(6deg)}}
-@media(prefers-reduced-motion:reduce){.shake{animation:none}#shot{transition:none}}
 .stage2{display:grid;gap:18px;align-items:center}
 @media(min-width:900px){.stage2{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}#view:has(.stage2){max-width:1500px}}
 @media(max-height:900px){#stage{padding:34px 16px 14px}#view{gap:14px}.panel{padding:14px}#dock{padding:8px 16px}nav{padding:8px 16px}.stack{gap:10px}}
+.stop{display:block;width:100%;aspect-ratio:2;object-fit:cover;object-position:50% 85%;image-rendering:pixelated;border:4px solid var(--line)}
+.sign{background:#18784a;color:#fff;padding:6px 16px;margin:4px;box-shadow:0 -4px 0 #fff,0 4px 0 #fff,-4px 0 0 #fff,4px 0 0 #fff}
+.city{font-size:clamp(34px,5vw,68px)}.space{height:44vh}.arrive{gap:26px;padding:10px 24px}.bid input,.bid{min-height:0}
+.bid{display:flex;align-items:center;gap:10px;text-align:left;padding:4px 8px;font-size:20px}.bid span{flex:1;overflow-wrap:anywhere}.bid input{width:130px}.bid.won{background:var(--green)}.bid b{color:var(--gold)}
+#media{display:grid;place-items:center}#gift{image-rendering:pixelated}
